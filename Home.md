@@ -118,6 +118,10 @@ Cancelamento/Alteração do Agendamento:
 O proprietário pode optar por cancelar ou alterar o agendamento antes da data marcada.
 O sistema permite que o proprietário faça essas alterações diretamente pelo AutoConnect.
 
+Diagrama De Caso De Uso:
+
+
+
 
 
 

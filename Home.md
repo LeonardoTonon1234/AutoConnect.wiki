@@ -120,7 +120,7 @@ O sistema permite que o proprietário faça essas alterações diretamente pelo 
 
 Diagrama De Caso De Uso:
 
-![](https://github.com/LeonardoTonon1234/AutoConnect/blob/main/image.png?raw=true)
+![](https://github.com/LeonardoTonon1234/AutoConnect/blob/main/image%20(1).png?raw=true)
 
 
 

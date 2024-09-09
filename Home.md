@@ -64,20 +64,40 @@ O AutoConnect é uma plataforma digital abrangente que visa aprimorar a experiê
 - **Meta do Usuário:** Promover o AutoConnect e incentivar a participação na comunidade.
 - **Caso de Uso:** A equipe de marketing cria campanhas para divulgar os benefícios do AutoConnect. Eles incentivam os proprietários a usar o sistema e participar ativamente da comunidade.
 
-## Caso de Uso Resumido:
+## Casos de Uso Resumidos:
 
-### Personalização Online de Carros:
+### **Personalizar Carro Online:**
 - **Meta do Usuário:** Permitir que os clientes personalizem seus veículos.
-- **Caso de Uso Resumido:** O proprietário acessa o AutoConnect (site ou aplicativo), escolhe cores, acabamentos, acessórios e recursos tecnológicos, e visualiza as alterações em 3D ou realidade aumentada.
+- **Caso de Uso Resumido:**
+  1. O proprietário **acessa** o AutoConnect por meio do site ou aplicativo.
+  2. O sistema **exibe** as opções de personalização (cores, acabamentos, acessórios, recursos tecnológicos).
+  3. O proprietário **seleciona** as preferências desejadas.
+  4. O sistema **atualiza** a visualização em 3D ou realidade aumentada com as mudanças aplicadas.
+  5. O proprietário **revisa** a personalização e **confirma** as escolhas.
 
-### Agendamento de Serviços de Manutenção:
-- **Meta do Usuário:** Facilitar o agendamento de serviços.
-- **Caso de Uso Resumido:** O proprietário seleciona o tipo de serviço, escolhe data e horário disponíveis, e confirma o agendamento.
+---
 
-### Comunidade de Proprietários:
+### **Agendar Serviços de Manutenção:**
+- **Meta do Usuário:** Facilitar o agendamento de serviços de manutenção.
+- **Caso de Uso Resumido:**
+  1. O proprietário **acessa** o AutoConnect e **seleciona** a opção "Agendar Serviços".
+  2. O sistema **exibe** uma lista de serviços disponíveis (revisão, troca de óleo, alinhamento, etc.).
+  3. O proprietário **seleciona** o tipo de serviço necessário.
+  4. O sistema **exibe** as datas e horários disponíveis.
+  5. O proprietário **escolhe** a data e o horário desejado.
+  6. O sistema **confirma** o agendamento e **envia** uma notificação ao proprietário.
+
+---
+
+### **Participar da Comunidade de Proprietários:**
 - **Meta do Usuário:** Criar interação entre proprietários.
-- **Caso de Uso Resumido:** O proprietário compartilha experiências, fotos e dicas, e participa ativamente na comunidade.
+- **Caso de Uso Resumido:**
+  1. O proprietário **acessa** a seção "Comunidade" no AutoConnect.
+  2. O sistema **exibe** postagens e discussões de outros proprietários.
+  3. O proprietário **cria** uma postagem, **compartilha** fotos, ou **comenta** em postagens existentes.
+  4. O sistema **reconhece** a participação e **incentiva** com recompensas exclusivas.
 
+---
 ## Caso de Uso Crítico:
 ### Nome: Agendamento de Serviços de Manutenção
 - **Ator Principal:** Proprietário de Veículo (Cliente)

@@ -73,6 +73,26 @@ O AutoConnect é uma plataforma digital abrangente que visa aprimorar a experiê
 
 ---
 
+### **Atender Solicitações de Suporte:**
+- **Meta do Usuário:** Ajudar os proprietários a resolverem problemas ou tirar dúvidas sobre o AutoConnect.
+- **Caso de Uso Resumido:**
+  1. A equipe de suporte **recebe** uma solicitação de suporte de um cliente via AutoConnect.
+  2. O sistema **exibe** os detalhes do problema reportado pelo cliente.
+  3. A equipe de suporte **analisa** o problema e **fornece** uma solução ou orientação.
+  4. O sistema **envia** a resposta ao cliente e **registra** o atendimento.
+
+---
+
+### **Criar Campanha de Marketing:**
+- **Meta do Usuário:** Promover o AutoConnect e incentivar a participação na comunidade.
+- **Caso de Uso Resumido:**
+  1. A equipe de marketing **acessa** o AutoConnect e **cria** uma nova campanha promocional.
+  2. O sistema **exibe** as opções para segmentação de clientes (ex.: por tipo de veículo ou preferências de uso).
+  3. A equipe de marketing **seleciona** a segmentação e **configura** as mensagens e ofertas promocionais.
+  4. O sistema **distribui** a campanha para os clientes selecionados.
+
+---
+
 ### **Participar da Comunidade de Proprietários:**
 - **Meta do Usuário:** Criar interação entre proprietários.
 - **Caso de Uso Resumido:**
@@ -100,10 +120,3 @@ O AutoConnect é uma plataforma digital abrangente que visa aprimorar a experiê
 ## Diagrama De Caso De Uso:
 
 ![Diagrama de Caso de Uso](https://github.com/LeonardoTonon1234/AutoConnect/blob/main/image%20(1).png?raw=true)
-
-
-
-
-
-
-

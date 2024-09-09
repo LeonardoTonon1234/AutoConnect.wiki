@@ -120,3 +120,5 @@ O AutoConnect é uma plataforma digital abrangente que visa aprimorar a experiê
 ## Diagrama De Caso De Uso:
 
 ![Diagrama de Caso de Uso](https://github.com/LeonardoTonon1234/AutoConnect/blob/main/imagem_2024-09-09_162550646.png)
+
+---

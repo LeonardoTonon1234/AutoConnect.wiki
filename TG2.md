@@ -70,7 +70,7 @@ Na **página de customização de carro**, o usuário pode personalizar diversos
 #### Descrição:
 A **página de comunidade** oferece uma rede social dedicada aos entusiastas de automóveis, onde os usuários podem compartilhar experiências, fotos e interagir com outros membros da comunidade.
 
-![Página de Comunidade](URL_DA_IMAGEM_COMUNIDADE)
+![Página de Comunidade](https://github.com/LeonardoTonon1234/AutoConnect/blob/main/image%20(4).png)
 
 #### Elementos e Funcionalidades:
 - **Seção de Postagens**: No centro, é possível visualizar publicações de outros usuários, incluindo fotos de carros e modificações.

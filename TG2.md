@@ -88,7 +88,7 @@ A **página de comunidade** oferece uma rede social dedicada aos entusiastas de 
 #### Descrição:
 Nesta página, o usuário pode agendar serviços de manutenção para seu veículo, como revisão, troca de óleo e reparos. O agendamento é fácil, e o usuário pode escolher a data, hora e oficina de sua preferência.
 
-![Página de Agendamento de Serviços](URL_DA_IMAGEM_AGENDAMENTO)
+![Página de Agendamento de Serviços](https://github.com/LeonardoTonon1234/AutoConnect/blob/main/image%20(6).png)
 
 #### Elementos e Funcionalidades:
 - **Escolha de Serviços**: À esquerda, o usuário pode selecionar o tipo de serviço desejado.

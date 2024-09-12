@@ -3,7 +3,7 @@
 ## Modelo de Domínio
 
 ### Diagrama do Modelo de Domínio:
-![Diagrama do Modelo de Domínio](URL_DA_IMAGEM_DIAGRAMA)
+![Diagrama do Modelo de Domínio](https://github.com/LeonardoTonon1234/AutoConnect/blob/main/WhatsApp%20Image%202024-09-11%20at%2017.33.41_d981891a.jpg)
 
 ### Descrição de Como a Modelagem Foi Realizada:
 

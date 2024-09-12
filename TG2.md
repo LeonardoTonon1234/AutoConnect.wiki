@@ -53,7 +53,7 @@ A **página inicial** serve como o ponto de entrada da plataforma AutoConnect. N
 #### Descrição:
 Na **página de customização de carro**, o usuário pode personalizar diversos aspectos do veículo, como a cor, o tipo de roda e acessórios adicionais. O modelo 3D do carro é atualizado em tempo real para refletir as escolhas feitas pelo usuário.
 
-![Página de Customização](URL_DA_IMAGEM_CUSTOMIZACAO)
+![Página de Customização](https://github.com/LeonardoTonon1234/AutoConnect/blob/main/image%20(1).png)
 
 #### Elementos e Funcionalidades:
 - **Escolha de Cores**: Uma paleta de cores permite que o usuário altere a cor do veículo em tempo real.

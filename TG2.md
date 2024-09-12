@@ -105,7 +105,7 @@ Nesta página, o usuário pode agendar serviços de manutenção para seu veícu
 #### Descrição:
 A página de **suporte** oferece uma central de ajuda, onde os usuários podem encontrar respostas para perguntas frequentes ou entrar em contato diretamente com o suporte técnico da AutoConnect.
 
-![Página de Suporte](URL_DA_IMAGEM_SUPORTE)
+![Página de Suporte](https://github.com/LeonardoTonon1234/AutoConnect/blob/main/Imagem(2).jpg)
 
 #### Elementos e Funcionalidades:
 - **Perguntas Frequentes**: À esquerda, o usuário encontra respostas para as dúvidas mais comuns, como:

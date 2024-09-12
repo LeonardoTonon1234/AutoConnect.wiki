@@ -39,7 +39,7 @@ O **cabeçalho**, presente em todas as páginas, contém as seguintes seções c
 #### Descrição:
 A **página inicial** serve como o ponto de entrada da plataforma AutoConnect. Nela, os usuários podem navegar pelas principais funcionalidades através do cabeçalho, que permanece fixo em todas as páginas.
 
-![Página Inicial](URL_DA_IMAGEM_HOME)
+![Página Inicial](https://github.com/LeonardoTonon1234/AutoConnect/blob/main/image%20(5).png)
 
 #### Elementos e Funcionalidades:
 - **Logo e Cabeçalho**: Na parte superior, a logo da AutoConnect é exibida ao lado de um menu de navegação que permite o usuário acessar diretamente as páginas de **Customizar Carro**, **Comunidade**, **Agendamento de Serviços** e **Suporte**. A página atual é destacada em roxo.

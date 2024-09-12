@@ -119,7 +119,7 @@ A página de **suporte** oferece uma central de ajuda, onde os usuários podem e
 ---
 
 ### Link Interativo do Protótipo:
-[Link para o Protótipo Interativo no Figma](https://www.figma.com/proto/pHYBxHwSkBPUcXwAWuCGTP/Figma-basics?node-id=616-166&node-type=frame&t=v1RjrbNJfVqwAJhE-1&scaling=min-zoom&content-scaling=fixed&page-id=1669%3A162202)
+[Link para o Protótipo Interativo no Figma](https://www.figma.com/proto/pHYBxHwSkBPUcXwAWuCGTP/Figma-basics?node-id=4368-321039&node-type=frame&t=R4Ee7gzK5eYhPxOL-1&scaling=min-zoom&content-scaling=fixed&page-id=1669%3A162202)
 
 ---
 

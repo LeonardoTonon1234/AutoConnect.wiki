@@ -1,3 +1,5 @@
+# TG1 - Problema, Justificativa e Descrição do Produto
+
 ## Problema ou Oportunidade Percebida:
 A montadora de automóveis enfrenta o desafio de se destacar em um mercado altamente competitivo. Ela busca maneiras inovadoras de atrair e fidelizar clientes.
 
@@ -5,11 +7,12 @@ A montadora de automóveis enfrenta o desafio de se destacar em um mercado altam
 A demanda surge da necessidade de oferecer experiências diferenciadas aos clientes, melhorar a conveniência e fortalecer o relacionamento com os proprietários de seus veículos.
 
 ## Descrição Sucinta do Produto de Software:
+
 ### Nome do Produto:
 **AutoConnect**
 
 ### Descrição:
-O AutoConnect é uma plataforma digital abrangente que visa aprimorar a experiência dos clientes da montadora. Ele consiste em três principais componentes:
+O **AutoConnect** é uma plataforma digital abrangente que visa aprimorar a experiência dos clientes da montadora. Ele consiste em três principais componentes:
 
 1. **Personalização Online de Carros:**  
    Os clientes podem acessar o AutoConnect por meio do site da montadora ou de um aplicativo móvel. Lá, eles podem personalizar seus veículos, escolhendo cores, acabamentos, acessórios e recursos tecnológicos. O sistema oferece visualizações em 3D e realidade aumentada para que os clientes vejam como suas escolhas afetam a aparência final do carro.
@@ -20,16 +23,24 @@ O AutoConnect é uma plataforma digital abrangente que visa aprimorar a experiê
 3. **Comunidade de Proprietários:**  
    A plataforma inclui um espaço para compartilhamento de experiências entre os proprietários. Eles podem trocar histórias, fotos, dicas de viagens e modificações. A montadora incentiva a participação ativa, oferecendo recompensas exclusivas para membros ativos da comunidade.
 
+---
+
 ## Clientes, Usuários e Demais Envolvidos/Impactados:
+
 - **Clientes:** Proprietários de veículos da montadora.
 - **Usuários:** Clientes que interagem com o AutoConnect (personalizando carros, agendando serviços, participando da comunidade).
 - **Demais Envolvidos/Impactados:** Equipe de suporte ao cliente, equipe de marketing.
 
+---
+
 ## Principais Critérios de Qualidade para o Produto:
+
 - **Usabilidade:** O AutoConnect deve ser intuitivo e fácil de usar, independentemente do nível de habilidade tecnológica do usuário.
 - **Segurança dos Dados:** Proteger as informações pessoais dos clientes é fundamental.
 - **Confiabilidade:** O sistema de agendamento de serviços deve funcionar sem falhas, e as personalizações dos carros devem ser precisas.
 - **Engajamento da Comunidade:** A plataforma de compartilhamento deve incentivar a participação ativa e criar um senso de pertencimento.
+
+---
 
 ## Casos de Uso Resumidos:
 
@@ -114,5 +125,3 @@ O AutoConnect é uma plataforma digital abrangente que visa aprimorar a experiê
 ## Diagrama De Caso De Uso:
 
 ![Diagrama de Caso de Uso](https://github.com/LeonardoTonon1234/AutoConnect/blob/main/imagem_2024-09-09_162550646.png)
-
----

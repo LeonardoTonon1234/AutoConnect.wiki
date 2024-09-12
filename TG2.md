@@ -95,7 +95,7 @@ Nesta página, o usuário pode agendar serviços de manutenção para seu veícu
 - **Oficinas Mais Próximas**: À direita, são exibidas as oficinas mais próximas, com um botão que redireciona para o Google Maps ou Waze para mais informações.
 - **Calendário de Datas**: O usuário pode selecionar a data desejada para o serviço.
 - **Horário de Agendamento**: O usuário escolhe o horário desejado para o serviço.
-- **Cancelar Agendamento**: O usuário pode cancelar o agendamento diretamente nesta página, com a condição de que o cancelamento seja feito com até 48 horas de antecedência. Cancelamentos fora deste período acarretam em uma taxa.
+- **Cancelar Agendamento**: O usuário pode cancelar ou remarcar o agendamento diretamente nesta página, com a condição de que o cancelamento seja feito com até 48 horas de antecedência. Cancelamentos fora deste período acarretam em uma taxa.
 - **Cabeçalho**: O cabeçalho no topo da página indica que o usuário está na seção **Agendamento de Serviços**, destacada em roxo.
 
 ---

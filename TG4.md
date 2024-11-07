@@ -2,7 +2,7 @@
 
 ## Diagrama de Sequência
 
-![ Diagrama de Sequência]
+![ Diagrama de Sequência](https://github.com/LeonardoTonon1234/AutoConnect/blob/main/%7B0A76EB63-F101-471A-B95E-FCABD8234045%7D.png)
 
 ---
 

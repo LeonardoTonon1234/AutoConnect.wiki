@@ -2,7 +2,7 @@
 
 ## Diagrama de Sequência
 
-[Espaço para inserir a URL do Diagrama de Sequência]
+![ Diagrama de Sequência]
 
 ---
 

@@ -44,3 +44,5 @@
 ---
 
 **Observação**: O uso dos padrões GRASP contribui para uma estrutura de sistema organizada e eficiente, promovendo a facilidade de manutenção e a flexibilidade no desenvolvimento do **AutoConnect**.
+
+---

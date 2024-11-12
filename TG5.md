@@ -12,14 +12,14 @@ O sistema desenvolvido é uma plataforma digital para gerenciar e personalizar v
 - **Banco de Dados**: Armazena informações essenciais do sistema, como dados de usuários, configurações de personalização e históricos de manutenção.
 
 
-### Descrição dos Componentes e Conexões
+
 
 ## Descrição das Conexões dos Componentes
 
-- **Personalização de Veículo → Banco de Dados**: O módulo de Personalização de Veículo se conecta ao Banco de Dados para armazenar e recuperar configurações de personalização dos usuários. Essa conexão garante que as preferências dos usuários sejam salvas e possam ser acessadas em sessões futuras.
-- **Agendamento de Serviço → Banco de Dados**: O módulo de Agendamento de Serviço utiliza o Banco de Dados para registrar e consultar os agendamentos realizados pelos usuários. Isso permite um controle preciso dos serviços de manutenção e revisões futuras.
-- **Comunidade de Proprietários → Banco de Dados**: A Comunidade de Proprietários se conecta ao Banco de Dados para armazenar informações de interações, como postagens e comentários entre usuários, proporcionando um histórico de atividades.
-- **Autenticador → Banco de Dados**: O Autenticador interage com o Banco de Dados para verificar as credenciais dos usuários durante o login, garantindo que apenas usuários autorizados tenham acesso ao sistema.
+1. **Personalização de Veículo → Banco de Dados**: O módulo de Personalização de Veículo se conecta ao Banco de Dados para armazenar e recuperar configurações de personalização dos usuários. Essa conexão garante que as preferências dos usuários sejam salvas e possam ser acessadas em sessões futuras.
+2. **Agendamento de Serviço → Banco de Dados**: O módulo de Agendamento de Serviço utiliza o Banco de Dados para registrar e consultar os agendamentos realizados pelos usuários. Isso permite um controle preciso dos serviços de manutenção e revisões futuras.
+3. **Comunidade de Proprietários → Banco de Dados**: A Comunidade de Proprietários se conecta ao Banco de Dados para armazenar informações de interações, como postagens e comentários entre usuários, proporcionando um histórico de atividades.
+4. **Autenticador → Banco de Dados**: O Autenticador interage com o Banco de Dados para verificar as credenciais dos usuários durante o login, garantindo que apenas usuários autorizados tenham acesso ao sistema.
 ---
 
 **Diagrama de Componentes**

@@ -11,6 +11,8 @@ O sistema desenvolvido é uma plataforma digital para gerenciar e personalizar v
 - **Banco de Dados**: Armazena informações essenciais do sistema, como dados de usuários, configurações de personalização e históricos de manutenção.
 - **Interface do Aplicativo**: Serve como um ponto central de comunicação entre o usuário e os principais módulos do sistema, gerenciando a interação com as funcionalidades oferecidas.
 
+---
+
 ## Descrição das Conexões dos Componentes
 
 1. **Interface do Aplicativo → Personalização de Veículo**: A Interface do Aplicativo se conecta ao módulo de Personalização de Veículo para permitir que os usuários customizem o visual de seus veículos diretamente através do aplicativo.
@@ -27,3 +29,5 @@ O sistema desenvolvido é uma plataforma digital para gerenciar e personalizar v
 **Diagrama de Componentes**
 
 ![Diagrama de Componentes](https://github.com/LeonardoTonon1234/AutoConnect/blob/main/%7BCB6DD385-18C6-4BBA-B27C-1586D417055D%7D.png)
+
+---

@@ -24,4 +24,4 @@ O sistema desenvolvido é uma plataforma digital para gerenciar e personalizar v
 
 **Diagrama de Componentes**
 
-![Diagrama de Componentes](https://github.com/LeonardoTonon1234/AutoConnect/blob/main/%7BEA2105A9-98F6-41E7-A224-82CF9EFB6310%7D.png)
+![Diagrama de Componentes](https://github.com/LeonardoTonon1234/AutoConnect/commit/af2cb86561c8c71ff5b68aeb3474de15ca06e214)

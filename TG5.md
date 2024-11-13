@@ -1,7 +1,5 @@
 # TG5 – Modularização – Diagrama de Componentes
 
----
-
 ## Visão de Alto Nível do Sistema
 
 O sistema desenvolvido é uma plataforma digital para gerenciar e personalizar veículos, possibilitando que os usuários acessem funcionalidades como personalização visual, agendamento de serviços de manutenção e participação em uma comunidade de proprietários. O sistema é composto por módulos que desempenham funções específicas:

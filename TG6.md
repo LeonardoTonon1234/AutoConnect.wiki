@@ -2,7 +2,7 @@
 
 ## Diagrama de Pacotes
 
-![Diagrama de Pacotes](https://github.com/LeonardoTonon1234/AutoConnect/blob/main/{INSIRA_AQUI_O_LINK_DO_DIAGRAMA_DE_PACOTES}.png)
+![Diagrama de Pacotes](https://github.com/LeonardoTonon1234/AutoConnect/blob/main/%7B3F46E68B-16F1-41F8-993C-475322A46273%7D.png)
 
 ---
 
